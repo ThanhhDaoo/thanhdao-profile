@@ -2,9 +2,9 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/", "destination": "/profile_landingpage.html" },
-    { "source": "/kage", "destination": "/public/landing-pages/kage.html" },
-    { "source": "/kage/", "destination": "/public/landing-pages/kage.html" },
+    { "source": "/", "destination": "/profile_landingpage" },
+    { "source": "/kage", "destination": "/public/landing-pages/kage" },
+    { "source": "/kage/", "destination": "/public/landing-pages/kage" },
     { "source": "/secret-pathways-assets/:path*", "destination": "/public/landing-pages/secret-pathways-assets/:path*" },
     { "source": "/landing-pages/:path*", "destination": "/public/landing-pages/:path*" }
   ]
