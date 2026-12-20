@@ -1,6 +1,10 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/", "destination": "/profile_landingpage.html" }
+    { "source": "/", "destination": "/profile_landingpage.html" },
+    { "source": "/kage", "destination": "/public/landing-pages/kage.html" },
+    { "source": "/kage/", "destination": "/public/landing-pages/kage.html" },
+    { "source": "/secret-pathways-assets/:path*", "destination": "/public/landing-pages/secret-pathways-assets/:path*" },
+    { "source": "/landing-pages/:path*", "destination": "/public/landing-pages/:path*" }
   ]
 }
