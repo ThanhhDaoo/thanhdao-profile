@@ -1,11 +1,11 @@
 # Trần Thanh Đạo — Developer & Business Analyst Portfolio
 
-[![Vercel Deployment](https://img.shields.io/badge/Deployed%20with-Vercel-black?logo=vercel)](https://thanhdao-profile.vercel.app)
+[![Vercel Deployment](https://img.shields.io/badge/Deployed%20with-Vercel-black?logo=vercel)](https://thanhdao.cv)
 [![GPA](https://img.shields.io/badge/GPA-3.51%20%2F%204.0-emerald)](#)
 [![Credits](https://img.shields.io/badge/Credits-116%20%2F%20132-cyan)](#)
 [![Tech](https://img.shields.io/badge/Stack-Java%20%7C%20Flutter%20%7C%20Swift%20%7C%20BA-indigo)](#)
 
-> **Live Demo:** [https://thanhdao-profile.vercel.app](https://thanhdao-profile.vercel.app)
+> **Live Demo:** [https://thanhdao.cv](https://thanhdao.cv)
 
 Trang Portfolio cá nhân chính thức của **Trần Thanh Đạo** — Sinh viên năm cuối ngành Công nghệ Thông tin tại **Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng**.
 
@@ -22,7 +22,7 @@ Hồ sơ năng lực tổng thể (**Full-Cycle Perspective**), kết hợp tư 
 
 ## 🚀 Live Demo & Production
 
-- **URL:** [https://thanhdao-profile.vercel.app](https://thanhdao-profile.vercel.app)
+- **URL:** [https://thanhdao.cv](https://thanhdao.cv)
 - **Deployment Platform:** Vercel Global Edge Network
 
 ---
