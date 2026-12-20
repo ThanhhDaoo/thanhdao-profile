@@ -1,0 +1,5 @@
+code.md
+.DS_Store
+.env*
+.git
+.vercel

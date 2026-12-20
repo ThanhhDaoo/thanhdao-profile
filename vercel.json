@@ -1,6 +1,14 @@
 {
   "outputDirectory": ".",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.thanhdao.cv" }],
+      "destination": "https://thanhdao.cv/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/", "destination": "/profile_landingpage" },
     { "source": "/kage", "destination": "/public/landing-pages/kage" },
