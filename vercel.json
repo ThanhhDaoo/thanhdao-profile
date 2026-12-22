@@ -7,6 +7,12 @@
       "has": [{ "type": "host", "value": "www.thanhdao.cv" }],
       "destination": "https://thanhdao.cv/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "thanhdao-profile.vercel.app" }],
+      "destination": "https://thanhdao.cv/:path*",
+      "permanent": true
     }
   ],
   "rewrites": [
