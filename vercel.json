@@ -3,15 +3,15 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.thanhdao.cv" }],
-      "destination": "https://thanhdao.cv/:path*",
+      "destination": "https://thanhdao.cv/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "thanhdao-profile.vercel.app" }],
-      "destination": "https://thanhdao.cv/:path*",
+      "destination": "https://thanhdao.cv/$1",
       "permanent": true
     }
   ],
